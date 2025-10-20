@@ -57,6 +57,8 @@ The Drawing App enables users to:
 - **PNG Export** – Download your artwork as an image file
 - **Responsive Design** – Works seamlessly across devices
 
+<img width="1911" height="960" alt="image" src="https://github.com/user-attachments/assets/f6baedd0-b202-426c-b546-0cbf1e06e881" />
+
 ## ⚙️ Technology Stack
 ```text
 ┌─────────────────────────────────────┐
